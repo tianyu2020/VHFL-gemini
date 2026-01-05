@@ -1,0 +1,53 @@
+{
+    "cloudserver": "PahEVS",
+    "mobility": {
+        "average_speed": 20,
+        "std_speed": 3,
+        "average_lambda": 0.5
+    },
+    "data": {
+        "dataset": "cifar10",
+        "data_split_mode": "niid_nesize",
+        "niid_para": "five_class",
+        "niid_nesize_beta": 0.4,
+        "total_data_train": 50000,
+        "total_data_test": 10000
+    },
+    "model": {
+        "model_name": "Cifar10ModelCNN",
+        "model_complexity": 6291652,
+        "model_size": 83333632
+    },
+    "paths": {
+        "data": "./data_reader/datasets",
+        "model": "./models",
+        "case_name": "dqn_randomcs_ea"
+    },
+    "hfl": {
+        "cloud_intervals": 5,
+        "edge_intervals": 5,
+        "target_accuracy": 0.75
+    },
+    "css": {
+        "cd_method": "Random",
+        "num_select_vehicle": 4
+    },
+    "dqn_online": {
+        "learning_rate": 0.01,
+        "gamma": 0.9,
+        "epsilon_initial": 1.0,
+        "epsilon_decay": 0.98,
+        "epsilon_min": 0.01,
+        "memory_size": 32,
+        "batch_size": 16,
+        "target_update": 4,
+        "hidden_layers": [
+            128,
+            64
+        ],
+        "reward_xi": 100,
+        "rewards_log": "output/dqn_oneline_rewards.csv",
+        "saved_model": "output/dqn_models/dqn_online_model",
+        "trained_model": "output/dqn_models/dqn_online.h5"
+    }
+}

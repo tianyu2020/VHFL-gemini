@@ -1,0 +1,18 @@
+# datasets
+data_reader/datasets/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# logs & outputs
+logs/
+outputs/
+checkpoints/
+
+# system
+.DS_Store
+Thumbs.db
+
